@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Barlow Semi Condensed", ui-sans-serif, system-ui, sans-serif;
+
+  --color-gold-500: hsl(39, 89%, 49%);
+  --color-gold-600: hsl(28, 76%, 44%);
+  --color-blue-500: hsl(230, 89%, 62%);
+  --color-blue-700: hsl(229, 64%, 46%);
+  --color-red-600: hsl(349, 71%, 52%);
+  --color-red-800: hsl(347, 75%, 35%);
+  --color-purple-600: hsl(261, 73%, 60%);
+  --color-purple-700: hsl(261, 51%, 44%);
+  --color-lightblue-400: hsl(189, 59%, 53%);
+  --color-lightblue-500: hsl(194, 58%, 42%);
+  --color-navy-900: hsl(229, 25%, 31%);
+  --color-score-blue: hsl(229, 64%, 46%);
+  --color-header-outline: hsl(217, 16%, 45%);
+  --color-bg-from: hsl(214, 47%, 23%);
+  --color-bg-to: hsl(237, 48%, 15%);
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: radial-gradient(circle at top, var(--color-bg-from), var(--color-bg-to));
+  background-attachment: fixed;
+}
